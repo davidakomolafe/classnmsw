@@ -22,3 +22,14 @@ This repository contains the official Python implementation for ClassNMSW, a com
 Ensure you have Python 3.8+ installed. Install the required libraries:
 ```bash
 pip install -r requirements.txt
+
+@article{akomolafe2026classnmsw,
+  author    = {Akomolafe, David and Klinger, Jordan and Saha, Nepu and Kuns, Miranda and Linck, Martin and El Zahab, Zach and Bhattacharyya, Debangsu},
+  title     = {ClassNMSW- a real-time classification approach for non-recycled municipal solid waste using hyperspectral imaging},
+  journal   = {Computers \& Chemical Engineering},
+  volume    = {213},
+  pages     = {109742},
+  year      = {2026},
+  doi       = {10.1016/j.compchemeng.2026.109742},
+  url       = {[https://doi.org/10.1016/j.compchemeng.2026.109742](https://doi.org/10.1016/j.compchemeng.2026.109742)}
+}
