@@ -31,5 +31,5 @@ pip install -r requirements.txt
   pages     = {109742},
   year      = {2026},
   doi       = {10.1016/j.compchemeng.2026.109742},
-  url       = {[https://doi.org/10.1016/j.compchemeng.2026.109742](https://doi.org/10.1016/j.compchemeng.2026.109742)}
+  url       = {[https://doi.org/10.1016/j.compchemeng.2026.109742]}
 }
